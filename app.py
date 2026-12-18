@@ -34,7 +34,7 @@ st.markdown("""
 
 st.markdown("""
 <div class="hero">
-    <h1>📝 AI Text Summarizer</h1>
+    <h1>📝 AI Text Content Summarizer</h1>
     <p>Turn long content into clear, easy-to-understand summaries using Groq AI.</p>
 </div>
 """, unsafe_allow_html=True)
